@@ -1,0 +1,265 @@
+{
+  "updated_at": "2026-12-19T15:30:00+00:00",
+  "sources": {
+    "nyt": [
+      {
+        "id": "nyt_seed01",
+        "source_id": "nyt",
+        "source_name": "The New York Times",
+        "layer": "L1",
+        "type": "article",
+        "title": "Central Banks Weigh Slower Rate Path as Services Inflation Proves Sticky",
+        "link": "https://www.nytimes.com/",
+        "author": "Jeanna Smialek",
+        "published": "Dec 19, 2026",
+        "excerpt": "Policymakers across Washington and Frankfurt are signaling patience, pointing to resilient labor demand and shifting global supply chains.",
+        "body": "Policymakers across Washington and Frankfurt are signaling patience, pointing to resilient labor demand and shifting global supply chains.\n\nWhile goods prices have largely stabilized over the past twelve months, housing and personal services continue to exert upward pressure on core inflation metrics. Economists note that the transition from emergency tightening to a steady-state neutral rate is proving more delicate than markets anticipated.\n\nRun the GitHub Actions workflow in your repository to automatically replace this initial seed with today's live articles from The New York Times RSS feed.",
+        "image": "",
+        "audio": ""
+      },
+      {
+        "id": "nyt_seed02",
+        "source_id": "nyt",
+        "source_name": "The New York Times",
+        "layer": "L1",
+        "type": "article",
+        "title": "Inside the Quiet Revival of Independent Print Journals in New York and London",
+        "link": "https://www.nytimes.com/",
+        "author": "Alexandra Jacobs",
+        "published": "Dec 19, 2026",
+        "excerpt": "Fatigued by algorithmic feeds, younger urban readers are subscribing to quarterly essays, literary broadsheets, and niche book reviews.",
+        "body": "Fatigued by algorithmic feeds, younger urban readers are subscribing to quarterly essays, literary broadsheets, and niche book reviews.\n\nSmall publishers report that print subscriptions and curated email editions have grown steadily, driven by readers willing to pay for deliberate pacing and human editorship.\n\nTrigger the Update Newsstand Feeds workflow on GitHub to populate this column with real-time headlines.",
+        "image": "",
+        "audio": ""
+      },
+      {
+        "id": "nyt_seed03",
+        "source_id": "nyt",
+        "source_name": "The New York Times",
+        "layer": "L1",
+        "type": "article",
+        "title": "Cities Rethink Downtown Zoning as Hybrid Work Becomes Permanent",
+        "link": "https://www.nytimes.com/",
+        "author": "Conor Dougherty",
+        "published": "Dec 18, 2026",
+        "excerpt": "Municipal planners are converting mid-century office towers into mixed-use residential blocks and cultural spaces.",
+        "body": "Municipal planners are converting mid-century office towers into mixed-use residential blocks and cultural spaces, reshaping urban tax bases and daily transit patterns.",
+        "image": "",
+        "audio": ""
+      }
+    ],
+    "ft": [
+      {
+        "id": "ft_seed01",
+        "source_id": "ft",
+        "source_name": "Financial Times",
+        "layer": "L1",
+        "type": "article",
+        "title": "Sovereign Wealth Funds Pivot Toward Grid Infrastructure and Private Credit",
+        "link": "https://www.ft.com/",
+        "author": "Financial Times",
+        "published": "Dec 19, 2026",
+        "excerpt": "Institutional allocators seek long-duration real yields as power demand from data centers reshapes capital expenditure across Europe and Asia.",
+        "body": "Institutional allocators seek long-duration real yields as power demand from data centers reshapes capital expenditure across Europe and Asia.\n\nEnergy transmission, subsea cabling, and regional battery storage have moved from peripheral ESG mandates to the center of sovereign portfolio strategy.\n\nOnce GitHub Actions runs scripts/fetch_feeds.py, this Financial Times broadsheet updates twice daily automatically.",
+        "image": "",
+        "audio": ""
+      },
+      {
+        "id": "ft_seed02",
+        "source_id": "ft",
+        "source_name": "Financial Times",
+        "layer": "L1",
+        "type": "article",
+        "title": "European Luxury Houses Face a More Discerning Global Consumer",
+        "link": "https://www.ft.com/",
+        "author": "Financial Times",
+        "published": "Dec 18, 2026",
+        "excerpt": "Heritage groups are shifting emphasis from logo-heavy leather goods toward bespoke hospitality and discreet craftsmanship.",
+        "body": "Heritage groups are shifting emphasis from logo-heavy leather goods toward bespoke hospitality and discreet craftsmanship as aspirational spending cools.",
+        "image": "",
+        "audio": ""
+      },
+      {
+        "id": "ft_seed03",
+        "source_id": "ft",
+        "source_name": "Financial Times",
+        "layer": "L1",
+        "type": "article",
+        "title": "Japan's Corporate Governance Overhaul Draws Sustained Foreign Inflows",
+        "link": "https://www.ft.com/",
+        "author": "Financial Times",
+        "published": "Dec 18, 2026",
+        "excerpt": "Unwinding cross-shareholdings and higher capital efficiency targets continue to re-rate Tokyo equities.",
+        "body": "Unwinding cross-shareholdings and higher capital efficiency targets continue to re-rate Tokyo equities among global institutional managers.",
+        "image": "",
+        "audio": ""
+      }
+    ],
+    "newyorker": [
+      {
+        "id": "newyorker_seed01",
+        "source_id": "newyorker",
+        "source_name": "The New Yorker",
+        "layer": "L2",
+        "type": "article",
+        "title": "The Architecture of Attention in an Age of Endless Scroll",
+        "link": "https://www.newyorker.com/",
+        "author": "The New Yorker",
+        "published": "Dec 18, 2026",
+        "excerpt": "How the physical spaces in which we read—from nineteenth-century reading rooms to pocket screens—quietly dictate what we are capable of thinking.",
+        "body": "How the physical spaces in which we read—from nineteenth-century reading rooms to pocket screens—quietly dictate what we are capable of thinking.\n\nA book imposes a finite geometry: margins, weight, and an unmistakable sense of progress from left to right. A feed dissolves edges altogether, trading closure for perpetual anticipation.\n\nThis is a seed article. Run the Update Newsstand Feeds action on GitHub to stream the latest essays from The New Yorker.",
+        "image": "",
+        "audio": ""
+      },
+      {
+        "id": "newyorker_seed02",
+        "source_id": "newyorker",
+        "source_name": "The New Yorker",
+        "layer": "L2",
+        "type": "article",
+        "title": "Notes on Listening: Why Background Sound Became a Modern Shelter",
+        "link": "https://www.newyorker.com/",
+        "author": "The New Yorker",
+        "published": "Dec 17, 2026",
+        "excerpt": "From noise-cancelling headphones to curated ambient playlists, personal audio has transformed the city into an editable private room.",
+        "body": "From noise-cancelling headphones to curated ambient playlists, personal audio has transformed the city into an editable private room.",
+        "image": "",
+        "audio": ""
+      }
+    ],
+    "atlantic": [
+      {
+        "id": "atlantic_seed01",
+        "source_id": "atlantic",
+        "source_name": "The Atlantic",
+        "layer": "L2",
+        "type": "article",
+        "title": "The New Geography of Cultural Capital in America",
+        "link": "https://www.theatlantic.com/",
+        "author": "The Atlantic",
+        "published": "Dec 19, 2026",
+        "excerpt": "Status is no longer signaled primarily by conspicuous possessions, but by what one chooses to read, ignore, and pay to filter out.",
+        "body": "Status is no longer signaled primarily by conspicuous possessions, but by what one chooses to read, ignore, and pay to filter out.\n\nIn a media environment defined by infinite free supply, editorial scarcity has become the defining marker of the professional class. Curated newsletters, long-form print subscriptions, and ad-free audio form an invisible boundary around daily attention.",
+        "image": "",
+        "audio": ""
+      },
+      {
+        "id": "atlantic_seed02",
+        "source_id": "atlantic",
+        "source_name": "The Atlantic",
+        "layer": "L2",
+        "type": "article",
+        "title": "What Happens When Software Stops Asking for Subscriptions",
+        "link": "https://www.theatlantic.com/",
+        "author": "The Atlantic",
+        "published": "Dec 16, 2026",
+        "excerpt": "A quiet movement toward personal, single-purpose web tools is challenging the decade-old SaaS orthodoxy.",
+        "body": "A quiet movement toward personal, single-purpose web tools is challenging the decade-old SaaS orthodoxy.",
+        "image": "",
+        "audio": ""
+      }
+    ],
+    "lrb": [
+      {
+        "id": "lrb_seed01",
+        "source_id": "lrb",
+        "source_name": "London Review of Books",
+        "layer": "L3",
+        "type": "article",
+        "title": "On the Persistence of the Footnote",
+        "link": "https://www.lrb.co.uk/",
+        "author": "London Review of Books",
+        "published": "Dec 17, 2026",
+        "excerpt": "A review of three recent histories of scholarly apparatus, marginalia, and the slow craft of intellectual verification.",
+        "body": "A review of three recent histories of scholarly apparatus, marginalia, and the slow craft of intellectual verification.\n\nTo read a book from the back first—scanning its bibliography and notes before trusting its opening thesis—is to look behind the proscenium arch of scholarship.",
+        "image": "",
+        "audio": ""
+      }
+    ],
+    "larb": [
+      {
+        "id": "larb_seed01",
+        "source_id": "larb",
+        "source_name": "Los Angeles Review of Books",
+        "layer": "L3",
+        "type": "article",
+        "title": "Archive Fever in the Camera Roll",
+        "link": "https://lareviewofbooks.org/",
+        "author": "Los Angeles Review of Books",
+        "published": "Dec 18, 2026",
+        "excerpt": "Why thousands of unreviewed smartphone photographs say less about nostalgia than about our anxiety over present experience.",
+        "body": "Why thousands of unreviewed smartphone photographs say less about nostalgia than about our anxiety over present experience.\n\nWhen the marginal cost of pressing the shutter falls to zero, photography shifts from a rare commemorative object to a reflexive proof of presence.",
+        "image": "",
+        "audio": ""
+      }
+    ],
+    "publicbooks": [
+      {
+        "id": "publicbooks_seed01",
+        "source_id": "publicbooks",
+        "source_name": "Public Books",
+        "layer": "L3",
+        "type": "article",
+        "title": "Sonic Self-Control and the History of Functional Music",
+        "link": "https://www.publicbooks.org/",
+        "author": "Public Books",
+        "published": "Dec 18, 2026",
+        "excerpt": "Tracing the unexpected lineage from mid-century Muzak in factories to modern focus playlists and adaptive acoustic environments.",
+        "body": "Tracing the unexpected lineage from mid-century Muzak in factories to modern focus playlists and adaptive acoustic environments.\n\nSound studies scholars increasingly treat background music not merely as aesthetics, but as an everyday technology for regulating mood, tempo, and social boundaries.",
+        "image": "",
+        "audio": ""
+      }
+    ],
+    "aeon": [
+      {
+        "id": "aeon_seed01",
+        "source_id": "aeon",
+        "source_name": "Aeon",
+        "layer": "L3",
+        "type": "article",
+        "title": "How Everyday Curiosities Become Research Questions",
+        "link": "https://aeon.co/",
+        "author": "Aeon",
+        "published": "Dec 19, 2026",
+        "excerpt": "The art of problematization—turning a passing personal habit into a lens onto cognitive science, history, and political economy.",
+        "body": "The art of problematization—turning a passing personal habit into a lens onto cognitive science, history, and political economy.\n\nWhat distinguishes disciplined inquiry from casual browsing is not the grandness of the initial observation, but the willingness to translate private intuition into structural mechanisms.",
+        "image": "",
+        "audio": ""
+      }
+    ],
+    "ezraklein": [
+      {
+        "id": "ezraklein_seed01",
+        "source_id": "ezraklein",
+        "source_name": "The Ezra Klein Show",
+        "layer": "L4",
+        "type": "podcast",
+        "title": "How Media Diets Shape Political Imagination and Daily Focus",
+        "link": "https://www.nytimes.com/column/ezra-klein-podcast",
+        "author": "The New York Times",
+        "published": "Dec 18, 2026",
+        "excerpt": "A conversation on attention economics, institutional trust, and why slow journalism endures alongside AI tools.",
+        "body": "A conversation on attention economics, institutional trust, and why slow journalism endures alongside AI tools.\n\nRun the GitHub Actions workflow to populate direct playable MP3 episodes from The Ezra Klein Show RSS feed.",
+        "image": "",
+        "audio": ""
+      }
+    ],
+    "planetmoney": [
+      {
+        "id": "planetmoney_seed01",
+        "source_id": "planetmoney",
+        "source_name": "Planet Money",
+        "layer": "L4",
+        "type": "podcast",
+        "title": "The Hidden Economics of Paid Subscriptions and Information Scarcity",
+        "link": "https://www.npr.org/sections/money/",
+        "author": "NPR",
+        "published": "Dec 17, 2026",
+        "excerpt": "Why readers pay hundreds of dollars a year for curated publications when free news is everywhere.",
+        "body": "Why readers pay hundreds of dollars a year for curated publications when free news is everywhere.\n\nRun the GitHub Actions workflow to fetch direct playable MP3 audio from NPR Planet Money.",
+        "image": "",
+        "audio": ""
+      }
+    ]
+  }
+}
