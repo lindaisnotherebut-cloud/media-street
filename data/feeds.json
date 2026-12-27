@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:32:20.205385+00:00",
+  "updated_at": "2026-12-27T01:44:52.072998+00:00",
   "sources": {
     "nyt": [
       {
@@ -18,18 +18,18 @@
         "audio": ""
       },
       {
-        "id": "nyt_8e4d820000",
+        "id": "nyt_7309e670ed",
         "source_id": "nyt",
         "source_name": "The New York Times",
         "layer": "L1",
         "type": "article",
-        "title": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
-        "link": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
-        "author": "Michael Gold",
-        "published": "Sat, 26 Dec 2026 15:00:30 +0000",
-        "excerpt": "Using a tactic that had previously yielded little success, rogue Republicans and determined Democrats commandeered the House floor a record number of times this Congress.",
-        "body": "Senator Jeff Merkley, Democrat of Oregon, left; and Representatives Teresa Leger Fernández, Democrat of New Mexico; and Thomas Massie, Republican of Kentucky, speak to journalists last week after the House voted to override President Trump's veto of the Epstein Files Transparency Act II.",
-        "image": "https://static01.nyt.com/images/2026/12/24/multimedia/00dc-petitions-zkbg/00dc-petitions-zkbg-mediumSquareAt3X.jpg",
+        "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
+        "link": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+        "author": "Edward Wong",
+        "published": "Sat, 26 Dec 2026 20:18:06 +0000",
+        "excerpt": "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.",
+        "body": "Mr. Rubio speaking on Pnyx hill, where ancient Athenians held democratic assemblies, with the Parthenon in the background, in Athens on Oct. 7.",
+        "image": "https://static01.nyt.com/images/2026/11/01/multimedia/01dc-rubio-history-czqp/01dc-rubio-history-czqp-mediumSquareAt3X.jpg",
         "audio": ""
       },
       {
@@ -48,33 +48,18 @@
         "audio": ""
       },
       {
-        "id": "nyt_329cb35c6a",
+        "id": "nyt_da3175ba8b",
         "source_id": "nyt",
         "source_name": "The New York Times",
         "layer": "L1",
         "type": "article",
-        "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-        "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-        "author": "Andrew E. Kramer and Lars Dolder",
-        "published": "Sat, 26 Dec 2026 13:11:02 +0000",
-        "excerpt": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
-        "body": "A resident removing fragments of a broken window after an air attack in Kyiv, the capital of Ukraine, on Saturday.",
-        "image": "https://static01.nyt.com/images/2026/01/25/multimedia/25int-ukraine-strike-kcvt/25int-ukraine-strike-kcvt-mediumSquareAt3X.jpg",
-        "audio": ""
-      },
-      {
-        "id": "nyt_d2f9c32048",
-        "source_id": "nyt",
-        "source_name": "The New York Times",
-        "layer": "L1",
-        "type": "article",
-        "title": "Trump Kept a Coal Plant Open. Now Its Neighbors Fear for Their Wells.",
-        "link": "https://www.nytimes.com/2026/12/26/climate/trump-kept-a-coal-plant-open-now-its-neighbors-fear-for-their-wells.html",
-        "author": "Claire Brown",
-        "published": "Sat, 26 Dec 2026 10:00:19 +0000",
-        "excerpt": "A coal ash pond on the property has been leaking metals into the groundwater for years. Now, its closure may be delayed until 2031.",
-        "body": "A coal ash pond on the property has been leaking metals into the groundwater for years. Now, its closure may be delayed until 2031.",
-        "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23CLI-POLLUTION-COAL-ASH-stillpromo-hgwv/23CLI-POLLUTION-COAL-ASH-stillpromo-hgwv-mediumSquareAt3X.jpg",
+        "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+        "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+        "author": "Aaron Boxerman and Natan Odenheimer",
+        "published": "Sun, 27 Dec 2026 00:02:46 +0000",
+        "excerpt": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.",
+        "body": "For the second Saturday in a row, Benjamin Netanyahu called his supporters into the streets of Tel Aviv to demonstrate against Israel’s new government.",
+        "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-new-top-bqgc/26int-israel-protests-new-top-bqgc-mediumSquareAt3X.jpg",
         "audio": ""
       },
       {
@@ -108,18 +93,33 @@
         "audio": ""
       },
       {
-        "id": "nyt_da3175ba8b",
+        "id": "nyt_c4a93c9406",
         "source_id": "nyt",
         "source_name": "The New York Times",
         "layer": "L1",
         "type": "article",
-        "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
-        "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-        "author": "Aaron Boxerman",
-        "published": "Sat, 26 Dec 2026 15:37:45 +0000",
-        "excerpt": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, were expected to protest in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
-        "body": "Supporters of Benjamin Netanyahu, the former prime minister of Israel, have protested against the country’s new government in rallies that have regularly turned violent.",
-        "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-jbcm/26int-israel-protests-jbcm-mediumSquareAt3X.jpg",
+        "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+        "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+        "author": "Alan Yuhas and Abdi Latif Dahir",
+        "published": "Sat, 26 Dec 2026 22:26:50 +0000",
+        "excerpt": "The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.",
+        "body": "An Israeli strike hit an apartment of a residential complex in Dohat al-Hoss, south of Beirut, on Saturday.",
+        "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-hezbollah-photo-kpmj/26int-israel-hezbollah-photo-kpmj-mediumSquareAt3X.jpg",
+        "audio": ""
+      },
+      {
+        "id": "nyt_8f0b7068aa",
+        "source_id": "nyt",
+        "source_name": "The New York Times",
+        "layer": "L1",
+        "type": "article",
+        "title": "Chi Phi Fraternity Sued by Cornell’s Jane Doe Had an Adviser. Where Was He?",
+        "link": "https://www.nytimes.com/2026/12/26/nyregion/cornell-jane-doe-chi-phi-adviser.html",
+        "author": "Debra Kamin",
+        "published": "Sat, 26 Dec 2026 13:04:49 +0000",
+        "excerpt": "The adviser, 52-year-old Rob Shuck, spent 13 years as a student, living for much of that time in the basement of the Chi Phi fraternity house.",
+        "body": "As president of the Chapter House Association, Robert Shuck was a liaison between Chi Phi and Cornell. Some alumni accuse of him not paying close enough attention.",
+        "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26met-cornell-schuck-top-mtlj/26met-cornell-schuck-top-mtlj-mediumSquareAt3X.jpg",
         "audio": ""
       }
     ],
@@ -200,21 +200,6 @@
         "audio": ""
       },
       {
-        "id": "ft_c08a0ac25d",
-        "source_id": "ft",
-        "source_name": "Financial Times",
-        "layer": "L1",
-        "type": "article",
-        "title": "Finland says downed object was probably a Russian cruise missile",
-        "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
-        "author": "Financial Times",
-        "published": "Fri, 25 Dec 2026 23:29:11 GMT",
-        "excerpt": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
-        "body": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
-        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ffa93b913-b5db-46a6-bd31-58477dfa63bc.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-        "audio": ""
-      },
-      {
         "id": "ft_27c03bf88a",
         "source_id": "ft",
         "source_name": "Financial Times",
@@ -243,24 +228,24 @@
         "body": "The Gripen jet has made Sweden the envy of Europe as fellow Nato members try to build next-generation fighters",
         "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fce50715b-6b9e-4120-8b04-213fc46b3213.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
         "audio": ""
+      },
+      {
+        "id": "ft_99d709c6ef",
+        "source_id": "ft",
+        "source_name": "Financial Times",
+        "layer": "L1",
+        "type": "article",
+        "title": "China on course for $300bn tax record after crackdown on wealthy",
+        "link": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1",
+        "author": "Financial Times",
+        "published": "Sat, 26 Dec 2026 05:00:20 GMT",
+        "excerpt": "Beijing has stepped up enforcement in 2026 to boost central government revenues",
+        "body": "Beijing has stepped up enforcement in 2026 to boost central government revenues",
+        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F34d2e9ed-1632-4b01-943a-9076308513bf.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+        "audio": ""
       }
     ],
     "newyorker": [
-      {
-        "id": "newyorker_6c2544cc19",
-        "source_id": "newyorker",
-        "source_name": "The New Yorker",
-        "layer": "L2",
-        "type": "article",
-        "title": "Luca Guadagnino Believes in Imperfection",
-        "link": "https://www.newyorker.com/magazine/2027/01/04/luca-guadagnino-believes-in-imperfection",
-        "author": "Michael Schulman",
-        "published": "Sat, 26 Dec 2026 11:00:00 +0000",
-        "excerpt": "In town for his new film, “Artificial,” about Sam Altman and OpenAI, the director visits MOMA and muses on Jeff Bezos, bro culture, and the role of A.I. in art.",
-        "body": "In town for his new film, “Artificial,” about Sam Altman and OpenAI, the director visits MOMA and muses on Jeff Bezos, bro culture, and the role of A.I. in art.",
-        "image": "https://media.newyorker.com/photos/6b2aadbc49aa947b80df17e1/master/pass/r50976.png",
-        "audio": ""
-      },
       {
         "id": "newyorker_961cb40aee",
         "source_id": "newyorker",
@@ -274,6 +259,21 @@
         "excerpt": "The star of “The Debut,” now the front-runner in the Academy’s Best Actress race, talks about why she’s drawn to the “extreme and fascinating” drama of everyday life.",
         "body": "The star of “The Debut,” now the front-runner in the Academy’s Best Actress race, talks about why she’s drawn to the “extreme and fascinating” drama of everyday life.",
         "image": "https://media.newyorker.com/photos/6b2c08fe47b696715e9161d3/master/pass/Schulman_Moore_79710_MFA_250219_Neptune_022_14.jpg",
+        "audio": ""
+      },
+      {
+        "id": "newyorker_6c2544cc19",
+        "source_id": "newyorker",
+        "source_name": "The New Yorker",
+        "layer": "L2",
+        "type": "article",
+        "title": "Luca Guadagnino Believes in Imperfection",
+        "link": "https://www.newyorker.com/magazine/2027/01/04/luca-guadagnino-believes-in-imperfection",
+        "author": "Michael Schulman",
+        "published": "Sat, 26 Dec 2026 11:00:00 +0000",
+        "excerpt": "In town for his new film, “Artificial,” about Sam Altman and OpenAI, the director visits MOMA and muses on Jeff Bezos, bro culture, and the role of A.I. in art.",
+        "body": "In town for his new film, “Artificial,” about Sam Altman and OpenAI, the director visits MOMA and muses on Jeff Bezos, bro culture, and the role of A.I. in art.",
+        "image": "https://media.newyorker.com/photos/6b2aadbc49aa947b80df17e1/master/pass/r50976.png",
         "audio": ""
       },
       {
